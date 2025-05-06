@@ -8,6 +8,30 @@ Welcome to the **toxic5018.me** Wiki! This space serves as a hub for all things 
 
 This site is a collection of projects, experiments, and showcases that demonstrate my technical expertise in game development, web technologies, and system design. Whether you're looking for inspiration, guidance, or just curious about my work, this Wiki is here to provide insights.
 
+## Who Am I?
+
+I’m **toxic5018** – a curious and focused developer obsessed with building things that *feel alive*. From voxel landscapes to mechanical systems, I enjoy experimenting with tech that simulates complex, interactive environments. I’m not afraid to dig deep into systems, and I thrive when fine-tuning performance, gameplay behavior, and design balance.
+
+This space is a reflection of my development identity – a hybrid of structure, creativity, and a lot of debugging. When I’m not pushing new features, I’m usually rethinking how to make things smarter, faster, and more immersive.
+
+If you're into digital architecture, gameplay systems, or pushing engines to their limits, we’ll get along just fine.
+
+## Experimental Area ⚠️
+
+Some sections of **toxic5018.me** contain experimental builds or prototype tools. These may:
+
+- Be unstable or crash your browser/device
+- Reset your saved progress or cached state
+- Produce broken visuals, performance spikes, or unexpected behaviors
+
+These areas are marked as **experimental** or **prototype**—enter at your own risk.
+
+**If you encounter bugs, glitches, or major issues**, please report them via email:
+
+📧 [toxicbusinessstudios@gmail.com](mailto:toxicbusinessstudios@gmail.com)
+
+I appreciate all reports and will do my best to patch issues in future updates.
+
 ## FAQ
 
 ### 1. **What is toxic5018.me?**
